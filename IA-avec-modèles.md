@@ -1,6 +1,7 @@
 # Pourquoi utiliser des modèles :
 
 * Explicabilité
+  * Sorte " d'échange de modèle " avec les humains
 * Echanges (entre IA)
   * Distinguer le modèle du "soi" (peu d'intérêt à partager) du modèle du reste de l'univers
   * Distinguer (si c'est possible) le modèle des règles du jeu ou de la physique de l'univers (= lois incontournables qui s'appliquent à tous et à tout) des modèles des autres entités de l'univers.
