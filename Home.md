@@ -1,1 +1,1 @@
-Welcome to the jkd wiki!
+Welcome to the jkd wiki !
